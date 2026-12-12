@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BattleBox/BattleBox.vcxproj" Id="9c1a6216-7e33-47bd-a6f4-5422e2025d12" />
+</Solution>
